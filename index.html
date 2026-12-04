@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Janice Lamas · Diagnóstico por Imagem em Brasília desde 1993</title>
+<meta name="description" content="Mamografia com tomossíntese, ultrassonografia, ressonância magnética, densitometria e check-up por fase da vida. Duas unidades em Brasília: Asa Sul e Lago Sul.">
+<meta name="theme-color" content="#a80001">
+<link rel="icon" href="assets/img/simbolo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preload" id="preload">
+  <div class="preload-box"><img src="assets/img/simbolo.svg" alt=""></div>
+  <p>CALIBRANDO · 1993—2026</p>
+</div>
+
+<!-- Régua de scan -->
+<div class="scan-rail" aria-hidden="true"><span id="railDot"></span><b id="railTxt">00%</b></div>
+
+<!-- Header -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Clínica Janice Lamas"><img src="assets/img/logo.svg" alt="Clínica Janice Lamas Radiologia"></a>
+    <nav class="nav">
+      <a href="#exames">Exames</a>
+      <a href="#serie">Série histórica</a>
+      <a href="#checkup">Check-up</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#dra-janice">Dra. Janice</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#convenios">Convênios</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="tel" href="tel:+556132135161">(61) 3213-5161</a>
+      <button class="btn btn-red" data-open-form>
+        <span>Agendar exame</span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Abrir menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav">
+  <a href="#exames">Exames</a><a href="#serie">Série histórica</a><a href="#checkup">Check-up</a><a href="#tecnologia">Tecnologia</a><a href="#dra-janice">Dra. Janice</a><a href="#unidades">Unidades</a><a href="#convenios">Convênios</a>
+  <button class="btn btn-red" data-open-form style="margin-top:20px;justify-self:start;align-self:flex-start">Agendar pelo WhatsApp</button>
+</nav>
+
+<main id="topo">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-bg-word" aria-hidden="true">precisão</div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Diagnóstico por imagem · Brasília · desde 1993</span>
+      <h1>
+        <span class="ln"><span>O melhor tratamento</span></span>
+        <span class="ln"><span>começa por um diagnóstico</span></span>
+        <span class="ln"><span>de <em>precisão.</em></span></span>
+      </h1>
+      <p class="lead rv d2">Mamografia 3D, ressonância, ultrassom e densitometria com tecnologia de ponta, laudos comparativos e o olhar de uma equipe que acompanha a sua história, exame após exame.</p>
+      <div class="hero-actions rv d3">
+        <button class="btn btn-red" data-open-form>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.2Z"/></svg>
+          <span>Agendar pelo WhatsApp</span>
+        </button>
+        <a class="btn btn-ghost" href="#exames"><span>Conhecer os exames</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+      <div class="hero-meta rv d3">
+        <div><strong data-count="33">0</strong><span>anos de história</span></div>
+        <div><strong>+<span data-count="2">0</span> mi</strong><span>de exames realizados</span></div>
+        <div><strong>4,8<small style="font-size:.5em;color:var(--red)">★</small></strong><span>avaliação no Google</span></div>
+      </div>
+    </div>
+
+    <div class="aperture" id="aperture">
+      <div class="aperture-frame">
+        <img class="on" src="assets/img/lago-10.jpg" alt="Sala de ressonância magnética da unidade Lago Sul" data-hud="RM · MAGNETOM ALTEA 1,5T" data-loc="LAGO SUL">
+        <img src="assets/img/lago-9.jpg" alt="Sala de mamografia com tomossíntese" data-hud="MAMOGRAFIA 3D · B.BRILLIANT" data-loc="TOMOSSÍNTESE">
+        <img src="assets/img/asa-5.jpg" alt="Recepção da unidade Asa Sul" data-hud="RECEPÇÃO · ACOLHIMENTO" data-loc="ASA SUL">
+        <img src="assets/img/lago-13.jpg" alt="Sala de espera da unidade Lago Sul" data-hud="ESPERA · CONFORTO" data-loc="LAGO SUL">
+        <div class="scanline"></div>
+        <div class="crosshair"></div>
+        <div class="hud tl"><i></i><span id="hudTxt">RM · MAGNETOM ALTEA 1,5T</span></div>
+        <div class="hud bl" id="hudLoc">LAGO SUL</div>
+        <div class="hud br">SCAN <span id="hudN">01</span>/04</div>
+      </div>
+      <div class="aperture-dots" id="apDots"></div>
+      <div class="aperture-badge">
+        <img src="assets/img/simbolo.svg" alt="">
+        <div><b>Selo CBR · INCA · ProQuaD</b><small>Qualidade certificada</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SELOS ================= -->
+<div class="seals" aria-label="Certificações e diferenciais">
+  <div class="seals-track">
+    <span>Selo CBR · Mamografia</span><span>Selo CBR · Ultrassonografia</span><span>Selo CBR · Ressonância magnética</span><span>INCA · Qualidade em mamografia</span><span>ProQuaD / ABRASSO · Densitometria</span><span>Pesquisa científica desde 2007</span><span>LAMAS IA · Apoio ao laudo</span>
+    <span>Selo CBR · Mamografia</span><span>Selo CBR · Ultrassonografia</span><span>Selo CBR · Ressonância magnética</span><span>INCA · Qualidade em mamografia</span><span>ProQuaD / ABRASSO · Densitometria</span><span>Pesquisa científica desde 2007</span><span>LAMAS IA · Apoio ao laudo</span>
+  </div>
+</div>
+
+<!-- ================= MANIFESTO ================= -->
+<section class="manifesto">
+  <div class="wrap manifesto-grid">
+    <div><span class="eyebrow">Nossa missão</span></div>
+    <div>
+      <p class="big" id="manifesto">Um exame não é uma imagem isolada. É um capítulo da sua história. Desde 1993, unimos ciência, tecnologia e cuidado para que cada laudo seja lido com precisão, comparado com o seu passado e entregue por quem conhece você. Conhecimento para valorizar a vida.</p>
+      <div class="manifesto-sign rv">
+        <img src="assets/img/dra-janice.jpg" alt="Dra. Janice Lamas">
+        <div><b>Dra. Janice M. Lamas</b><span>Fundadora e responsável técnica · MD, PhD</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXAMES ================= -->
+<section class="sec exams" id="exames">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">Exames e serviços</span>
+      <h2 class="rv d1">Um índice completo do <em>cuidado</em> por imagem.</h2>
+      <p class="lead rv d2">Passe o cursor para espiar e clique para abrir cada serviço. Da mamografia à ressonância, tudo com laudo estruturado e arquivado para comparação futura.</p>
+    </div>
+
+    <div class="exam-list" id="examList">
+      <!-- 01 -->
+      <div class="exam rv" data-img="assets/img/lago-9.jpg">
+        <button class="exam-row"><span class="n">01</span><h3>Mamografia &amp; Tomossíntese 3D</h3><span class="tags"><span class="tag red">Mamógrafo mais avançado do Brasil</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Nossa história começou na mamografia, e ela continua sendo a nossa especialidade. Com o Siemens MAMMOMAT B.brilliant, a tomossíntese 3D tem ângulo de 50° e compressão inteligente, com mais conforto e mais detalhe.</p>
+            <ul><li>Até 60% mais conforto na compressão</li><li>Entrevista clínica antes do exame</li><li>Apoio do software LAMAS IA na leitura</li><li>Laudo comparativo e evolutivo</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Mamografia / Tomossíntese">Agendar mamografia <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/lago-9.jpg" alt="Sala de mamografia" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 02 -->
+      <div class="exam rv" data-img="assets/img/eq-logiq.jpg">
+        <button class="exam-row"><span class="n">02</span><h3>Ultrassonografia &amp; Doppler</h3><span class="tags"><span class="tag">Asa Sul</span><span class="tag">Lago Sul</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Quatro aparelhos GE LOGIQ Totus, iguais nas duas unidades, para que a sua série histórica seja comparável onde quer que você faça o exame.</p>
+            <ul><li>Mamas, axilas, tireoide, abdome, pelve e próstata</li><li>Doppler de carótidas, aorta, renais e membros</li><li>Obstétrico e transvaginal</li><li>Articulações e partes moles</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Ultrassonografia / Doppler">Agendar ultrassom <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/asa-7.jpg" alt="Sala de exame" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 03 -->
+      <div class="exam rv" data-img="assets/img/lago-10.jpg">
+        <button class="exam-row"><span class="n">03</span><h3>Ressonância Magnética</h3><span class="tags"><span class="tag red">Exclusivo Lago Sul</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Siemens MAGNETOM Altea 1,5 T com inteligência artificial, numa sala pensada para acalmar: luz natural, paisagem e silêncio. São mais de 140 protocolos de exame.</p>
+            <ul><li>Crânio, coluna, articulações e plexos</li><li>Mamas, próstata multiparamétrica e pelve (endometriose profunda)</li><li>Angiorressonâncias e perfusão</li><li>Abdome, colangiorressonância e RM fetal</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Ressonância magnética">Agendar ressonância <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/lago-10.jpg" alt="Sala de ressonância magnética" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 04 -->
+      <div class="exam rv" data-img="assets/img/eq-idxa.jpg">
+        <button class="exam-row"><span class="n">04</span><h3>Densitometria Óssea</h3><span class="tags"><span class="tag">GE Lunar iDXA</span><span class="tag">TBS</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Avaliação da saúde dos ossos com GE Lunar iDXA e análise TBS da microarquitetura óssea. O laudo traz T-score, Z-score e o comparativo com seus exames anteriores.</p>
+            <ul><li>Coluna e fêmur</li><li>Antebraço</li><li>Corpo inteiro</li><li>Mediante pedido médico</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Densitometria óssea">Agendar densitometria <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/eq-idxa.jpg" alt="Densitômetro GE Lunar iDXA" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 05 -->
+      <div class="exam rv" data-img="assets/img/ex-composicao.jpg">
+        <button class="exam-row"><span class="n">05</span><h3>Composição Corporal por DXA</h3><span class="tags"><span class="tag">Gráfico de tendência</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Mais preciso que a balança: mede massa gorda, magra e óssea, no total e por segmento do corpo. É ideal para quem quer acompanhar a evolução com dados.</p>
+            <ul><li>Gordura visceral e distribuição por segmento</li><li>Massa magra (braços, pernas e tronco)</li><li>Gráficos de evolução a cada exame</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Composição corporal (DXA)">Agendar composição corporal <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/ex-composicao.jpg" alt="Composição corporal" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 06 -->
+      <div class="exam rv" data-img="assets/img/asa-7.jpg">
+        <button class="exam-row"><span class="n">06</span><h3>Elastografia Hepática</h3><span class="tags"><span class="tag">Rigidez + gordura</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Avalia a rigidez e a gordura do fígado no mesmo atendimento, de forma não invasiva. O laudo inclui um gráfico de tendência para acompanhar a resposta ao tratamento.</p>
+            <ul><li>Estudo multiparamétrico do fígado</li><li>Exame rápido e indolor</li><li>Comparativo evolutivo no laudo</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Elastografia hepática">Agendar elastografia <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/eq-logiq.jpg" alt="Ultrassom GE LOGIQ Totus" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 07 -->
+      <div class="exam rv" data-img="assets/img/ex-biopsia.jpg">
+        <button class="exam-row"><span class="n">07</span><h3>Biópsias &amp; Procedimentos Mamários</h3><span class="tags"><span class="tag">Guiados por ultrassom</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>Core biopsy e mamotomia guiadas por ultrassonografia, nas duas unidades, conduzidas por uma equipe que entende o momento delicado de cada paciente.</p>
+            <ul><li>Core biopsy orientada por ultrassom</li><li>Mamotomia</li><li>Acolhimento antes, durante e depois</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Biópsia mamária">Falar sobre biópsia <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/ex-biopsia.jpg" alt="Procedimentos mamários" loading="lazy"></div>
+        </div></div></div>
+      </div>
+      <!-- 08 -->
+      <div class="exam rv" data-img="assets/img/ex-nutricao.jpg">
+        <button class="exam-row"><span class="n">08</span><h3>Nutrição</h3><span class="tags"><span class="tag red">Exclusivo Asa Sul</span><span class="tag">Particular</span></span><span class="plus"></span></button>
+        <div class="exam-body"><div><div class="exam-inner">
+          <div class="txt">
+            <p>A nutrição integrada ao diagnóstico por imagem: o resultado da composição corporal e da elastografia vira um plano alimentar com metas que dá para medir.</p>
+            <ul><li>Consulta nutricional individual</li><li>Integração com DXA e elastografia</li><li>Atendimento particular</li></ul>
+            <button class="btn btn-red" data-open-form data-exam="Nutrição">Agendar consulta <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="pic"><img src="assets/img/ex-nutricao.jpg" alt="Nutrição" loading="lazy"></div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hover-prev" id="hoverPrev"><img src="assets/img/lago-9.jpg" alt=""></div>
+</section>
+
+<!-- ================= SÉRIE HISTÓRICA ================= -->
+<section class="sec history" id="serie">
+  <div class="wrap hist-grid">
+    <div class="hist-copy">
+      <span class="eyebrow light rv">Laudo evolutivo</span>
+      <h2 class="rv d1">O valor está na <em>comparação.</em></h2>
+      <p class="lead rv d2">Seus exames ficam arquivados em nuvem e cada novo laudo é lido ao lado dos anteriores, pela mesma equipe. É assim que mudanças sutis aparecem cedo e que a sua evolução ganha forma.</p>
+      <p class="rv d2" style="color:#a9a39c;font-size:.95rem">Escolha um exame e arraste a linha do tempo para ver como o laudo inteligente acompanha você:</p>
+      <div class="hist-tabs rv d3" id="histTabs">
+        <button class="on" data-k="dexa">Densitometria</button>
+        <button data-k="comp">Composição corporal</button>
+        <button data-k="elas">Elastografia</button>
+      </div>
+    </div>
+    <div class="monitor rv d2">
+      <div class="monitor-top"><span id="mTitle">T-score · Coluna lombar</span><span class="live"><i></i>Laudo estruturado</span></div>
+      <div class="readout"><span class="val" id="mVal">-0,8</span><span class="unit" id="mUnit">T-SCORE</span><span class="delta" id="mDelta">Referência</span></div>
+      <svg class="chart" id="chart" viewBox="0 0 560 240" preserveAspectRatio="none">
+        <defs><linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a52" stop-opacity=".28"/><stop offset="1" stop-color="#ff5a52" stop-opacity="0"/></linearGradient></defs>
+        <g class="grid"></g>
+        <rect class="band" id="band" x="0" y="0" width="560" height="0"/>
+        <text class="bandlbl" id="bandLbl" x="8" y="0">FAIXA DE REFERÊNCIA</text>
+        <path class="area" id="area" d=""/>
+        <path class="path" id="path" d=""/>
+        <line class="cursor" id="cursor" x1="0" x2="0" y1="10" y2="214"/>
+        <g id="pts"></g>
+        <g id="yrs"></g>
+      </svg>
+      <div class="scrub">
+        <input type="range" id="scrub" min="0" max="7" value="7" step="1" aria-label="Ano do exame">
+        <div class="scrub-lbl"><span>1º exame</span><span id="mYear">2026</span><span>Hoje</span></div>
+      </div>
+      <p class="note">* Dados ilustrativos para demonstrar o laudo comparativo. A interpretação é sempre do seu médico.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHECK-UP ================= -->
+<section class="sec checkup" id="checkup">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">Check-up por fase da vida</span>
+      <h2 class="rv d1">O exame certo, na <em>fase certa.</em></h2>
+      <p class="lead rv d2">Ajuste o perfil e veja um roteiro de prevenção pensado para cada momento. Envelhecer bem também se acompanha por imagem.</p>
+    </div>
+    <div class="ck-wrap rv">
+      <div class="ck-pic" id="ckPic">
+        <div class="ck-blur" id="ckBlur"></div>
+        <p class="ck-note">Cada fase pede um <em>olhar</em> diferente.</p>
+        <div class="ck-imgs">
+        <img class="on" src="assets/img/ck-30-45.jpg" alt="Mulheres de 30 a 45 anos" data-k="f1">
+        <img src="assets/img/ck-mulher45.jpg" alt="Mulheres acima de 45 anos" data-k="f2">
+        <img src="assets/img/ck-todos.jpg" alt="Pessoas de diferentes idades" data-k="m1">
+        <img src="assets/img/ck-homem45.jpg" alt="Homens acima de 45 anos" data-k="m2">
+        <img src="assets/img/envelhecer.jpg" alt="Grupo de idosos sorrindo" data-k="s">
+        </div>
+        <div class="ck-age"><small>Seu perfil</small><b id="ckAgeBig">38 anos</b></div>
+      </div>
+      <div class="ck-panel">
+        <div class="seg" id="ckSex"><span class="pill"></span><button class="on" data-v="f">Mulher</button><button data-v="m">Homem</button></div>
+        <div class="age-range">
+          <label><span>Idade</span><b id="ckAge" style="color:var(--ink)">38</b></label>
+          <input type="range" id="ckRange" min="30" max="80" value="38" aria-label="Idade">
+        </div>
+        <div class="ck-title"><span class="mono" id="ckTag">Roteiro 30–45 anos</span><h3 id="ckName">Prevenção que constrói a sua base</h3></div>
+        <ul class="ck-list" id="ckList"></ul>
+        <button class="btn btn-red" id="ckBtn" style="justify-self:start">Quero agendar este check-up <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="ck-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Roteiro de referência. A indicação é sempre do seu médico.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECNOLOGIA ================= -->
+<section class="tech" id="tecnologia">
+  <div class="tech-pin" id="techPin">
+    <div class="tech-sticky">
+      <div class="wrap tech-head">
+        <div class="sec-head">
+          <span class="eyebrow">Parque tecnológico</span>
+          <h2>Tecnologia que <em>enxerga</em> mais, com menos desconforto.</h2>
+        </div>
+        <div class="tech-count"><b id="techN">01</b> / 05</div>
+      </div>
+      <div class="tech-track" id="techTrack">
+        <article class="machine">
+          <div class="m-pic"><img src="assets/img/eq-mammomat.jpg" alt="Siemens MAMMOMAT B.brilliant" loading="lazy"><span class="unit">Siemens Healthineers</span></div>
+          <div class="m-txt"><span class="mono">Mamografia 3D</span><h3>MAMMOMAT B.brilliant</h3><p>Tomossíntese com ângulo amplo, compressão inteligente e reconstrução com IA, para imagens mais nítidas com menos desconforto.</p>
+            <div class="spec"><div><b>50°</b><span>ângulo de tomossíntese</span></div><div><b>60%</b><span>mais conforto</span></div></div></div>
+        </article>
+        <article class="machine">
+          <div class="m-pic"><img src="assets/img/eq-altea.jpg" alt="Siemens MAGNETOM Altea" loading="lazy"><span class="unit">Exclusivo Lago Sul</span></div>
+          <div class="m-txt"><span class="mono">Ressonância magnética</span><h3>MAGNETOM Altea 1,5 T</h3><p>Ressonância com inteligência artificial para exames mais rápidos e confortáveis, com alta resolução em mais de 140 protocolos.</p>
+            <div class="spec"><div><b>1,5 T</b><span>campo magnético</span></div><div><b>140+</b><span>protocolos de exame</span></div></div></div>
+        </article>
+        <article class="machine">
+          <div class="m-pic"><img src="assets/img/eq-logiq.jpg" alt="GE LOGIQ Totus" loading="lazy"><span class="unit">Nas duas unidades</span></div>
+          <div class="m-txt"><span class="mono">Ultrassonografia</span><h3>GE LOGIQ Totus</h3><p>Plataforma premium de ultrassom e Doppler. Como os aparelhos são idênticos nas duas unidades, seus exames são comparáveis em qualquer endereço.</p>
+            <div class="spec"><div><b>4</b><span>equipamentos</span></div><div><b>70+</b><span>tipos de exame</span></div></div></div>
+        </article>
+        <article class="machine">
+          <div class="m-pic"><img src="assets/img/eq-idxa.jpg" alt="GE Lunar iDXA" loading="lazy"><span class="unit">Selo ProQuaD</span></div>
+          <div class="m-txt"><span class="mono">Densitometria &amp; DXA</span><h3>GE Lunar iDXA</h3><p>Referência em densitometria e composição corporal, com análise TBS da qualidade óssea e gráficos de tendência no laudo.</p>
+            <div class="spec"><div><b>TBS</b><span>microarquitetura óssea</span></div><div><b>3 em 1</b><span>gordura · magra · óssea</span></div></div></div>
+        </article>
+        <article class="machine ia">
+          <div class="m-pic"><div class="ia-orb"><span></span><span></span><span></span><img src="assets/img/simbolo.svg" alt=""></div></div>
+          <div class="m-txt"><span class="mono">Pesquisa &amp; inovação</span><h3>LAMAS IA</h3><p>Software de apoio ao laudo com direção científica da Dra. Janice Lamas, construído sobre uma base mamográfica estudada desde 2007 e apresentada no IEEE MeMeA 2026.</p>
+            <div class="spec"><div><b>2007</b><span>base de pesquisa</span></div><div><b>IA</b><span>apoio à leitura</span></div></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NÚMEROS ================= -->
+<section class="numbers">
+  <div class="wrap num-grid">
+    <div class="num rv"><b data-count="1993" data-plain>0</b><span>Fundada em Brasília, nasceu da mamografia</span></div>
+    <div class="num rv d1"><b>+<span data-count="2">0</span><sup>mi</sup></b><span>exames realizados ao longo da nossa história</span></div>
+    <div class="num rv d2"><b><span data-count="93">0</span><sup>%</sup></b><span>de satisfação dos pacientes (SAC)</span></div>
+    <div class="num rv d3"><b><span data-count="96">0</span><sup>%</sup></b><span>de pacientes que voltam para os próximos exames</span></div>
+  </div>
+</section>
+
+<!-- ================= DRA. JANICE ================= -->
+<section class="sec" id="dra-janice">
+  <div class="wrap doctor-grid">
+    <div class="doctor-pic">
+      <div class="frame img-rv"><img src="assets/img/dra-janice.jpg" alt="Dra. Janice Lamas"><div class="crm"><b>Dra. Janice M. Lamas</b><span>CRM-DF 3570<br>RQE 3569</span></div></div>
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow rv">Fundadora · Responsável técnica</span>
+        <h2 class="rv d1">Uma vida dedicada a <em>ver antes.</em></h2>
+        <p class="lead rv d2">Médica radiologista, MD e PhD. Foi a primeira mulher a presidir a Academia de Medicina de Brasília e ajudou a escrever a revisão brasileira do BI-RADS. Hoje dirige a pesquisa científica do LAMAS IA.</p>
+      </div>
+      <div class="timeline" id="timeline">
+        <span class="prog" id="tlProg"></span>
+        <div class="tl-item"><span class="yr">1977</span><h4>Medicina pela UnB</h4><p>Depois, mestrado em Epidemiologia Clínica pela UnB e doutorado em Radiologia pela UFRJ.</p></div>
+        <div class="tl-item"><span class="yr">1993</span><h4>Nasce a Clínica Janice Lamas</h4><p>Fundada em 1º de julho, ao lado de Ruy Augusto Lamas Filho, a partir da mamografia.</p></div>
+        <div class="tl-item"><span class="yr">1994 — 2005</span><h4>Comissão Nacional de Mamografia do CBR</h4><p>Membro titular. Integrou a revisão brasileira do BI-RADS (2005).</p></div>
+        <div class="tl-item"><span class="yr">2007</span><h4>Começa a base de pesquisa</h4><p>Base mamográfica própria que daria origem ao LAMAS IA. Publicação na European Radiology em 2008.</p></div>
+        <div class="tl-item"><span class="yr">2012 — 2014</span><h4>Presidente da Academia de Medicina de Brasília</h4><p>Primeira mulher no cargo, ocupando a cadeira 07.</p></div>
+        <div class="tl-item"><span class="yr">2026</span><h4>IEEE MeMeA · Montevidéu</h4><p>A base mamográfica LAMAS é apresentada em congresso internacional de tecnologia médica.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UNIDADES ================= -->
+<section class="sec units" id="unidades">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">Duas unidades em Brasília</span>
+      <h2 class="rv d1">Ambientes feitos para <em>acolher.</em></h2>
+      <p class="lead rv d2">Arte nas paredes, luz natural e salas de espera que parecem uma sala de estar. Porque o cuidado começa antes do exame.</p>
+    </div>
+    <div class="unit-switch rv" id="unitSwitch">
+      <button class="on" data-u="lago"><span class="dot">LS</span><b>Lago Sul</b></button>
+      <button data-u="asa"><span class="dot">AS</span><b>Asa Sul</b></button>
+    </div>
+    <div class="unit-stage rv d1">
+      <div class="u-gallery" id="uGallery"><div class="u-thumbs" id="uThumbs"></div></div>
+      <div class="u-info fade-swap" id="uInfo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONVÊNIOS ================= -->
+<section class="sec" id="convenios">
+  <div class="wrap plans-grid">
+    <div>
+      <span class="eyebrow rv">Convênios</span>
+      <h2 class="rv d1" style="margin:1rem 0">Seu plano é <em>atendido?</em></h2>
+      <p class="lead rv d2">Digite o nome do seu convênio. Atendemos mais de 60 planos, e a cobertura de cada exame é confirmada no agendamento.</p>
+      <div class="search rv d3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="planSearch" placeholder="Ex.: Bradesco, GEAP, Cassi…" autocomplete="off" aria-label="Buscar convênio">
+      </div>
+      <p class="search-res" id="planRes"></p>
+    </div>
+    <div class="plan-cloud rv d2" id="planCloud"></div>
+  </div>
+</section>
+
+<!-- ================= ACESSO RÁPIDO ================= -->
+<section class="quick">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow light">Acesso rápido</span>
+      <h2>Tudo a um clique, <em style="color:#ff8a80">24 horas.</em></h2>
+    </div>
+    <div class="quick-grid">
+      <a class="qcard rv" href="https://weblaudos.janicelamas.com.br" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <div><h3>Resultados de exames</h3><p>Acesse seus laudos e imagens online, com histórico completo.</p></div>
+        <span class="go">Portal do paciente <span>→</span></span>
+      </a>
+      <a class="qcard rv d1" href="https://janicelamas.boaconsulta.com/" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span>
+        <div><h3>Autoagendamento</h3><p>Escolha data, horário e unidade sem sair de casa.</p></div>
+        <span class="go">Agendar online <span>→</span></span>
+      </a>
+      <a class="qcard rv d2" href="https://vueas.janicelamas.com.br" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M17 4l2 2"/></svg></span>
+        <div><h3>Área do médico</h3><p>Visualizador de imagens e cadastro de médico solicitante.</p></div>
+        <span class="go">Acesso médico <span>→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow rv">Antes do exame</span>
+      <h2 class="rv d1" style="margin:1rem 0">Perguntas <em>frequentes.</em></h2>
+      <p class="lead rv d2">Ficou com alguma dúvida? Nossa equipe responde pelo WhatsApp.</p>
+      <button class="btn btn-ghost rv d3" data-open-form style="margin-top:1.4rem">Falar com a equipe</button>
+    </div>
+    <div id="faqList">
+      <div class="faq-item rv"><button>Preciso de pedido médico para fazer o exame?<i></i></button><div class="a"><div><p>Para a maioria dos exames, sim. A densitometria óssea, por exemplo, é feita mediante pedido médico. No agendamento, nossa equipe confirma o que é necessário para o seu caso.</p></div></div></div>
+      <div class="faq-item rv"><button>A tomossíntese é coberta pelo meu convênio?<i></i></button><div class="a"><div><p>A cobertura da tomossíntese varia conforme o plano. Informe o seu convênio no agendamento e confirmamos a cobertura antes do exame.</p></div></div></div>
+      <div class="faq-item rv"><button>Onde faço ressonância magnética?<i></i></button><div class="a"><div><p>A ressonância magnética é realizada exclusivamente na unidade Lago Sul, no Siemens MAGNETOM Altea 1,5 T.</p></div></div></div>
+      <div class="faq-item rv"><button>Como recebo meus resultados?<i></i></button><div class="a"><div><p>Os laudos ficam disponíveis no portal de resultados. As imagens são arquivadas em nuvem, o que permite comparar cada novo exame com os anteriores.</p></div></div></div>
+      <div class="faq-item rv"><button>Vocês atendem aos fins de semana?<i></i></button><div class="a"><div><p>Sim. A unidade Lago Sul funciona de segunda a sexta, das 7h às 20h, e também aos sábados e domingos. A Asa Sul atende de segunda a sexta, das 8h às 18h.</p></div></div></div>
+      <div class="faq-item rv"><button>Existe algum preparo antes dos exames?<i></i></button><div class="a"><div><p>Alguns exames pedem preparo específico, como jejum ou bexiga cheia. Ao agendar, você recebe pelo WhatsApp as orientações completas para o seu exame.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="cta-box" id="ctaBox">
+      <img src="assets/img/lago-4.jpg" alt="Fachada da unidade Lago Sul" id="ctaImg">
+      <div class="in">
+        <span class="eyebrow light">Qualidade, ciência e confiança</span>
+        <h2>Seu próximo exame começa com <em>uma conversa.</em></h2>
+        <p>Responda quatro perguntas rápidas e nossa equipe já recebe tudo o que precisa para agendar você.</p>
+        <button class="btn btn-red" data-open-form style="justify-self:start">Montar minha ficha <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <img src="assets/img/logo-branca.svg" alt="Clínica Janice Lamas">
+        <p style="margin-top:18px;max-width:30ch">Referência em diagnóstico por imagem em Brasília desde 1993.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/clinicajanicelamasradiologia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://facebook.com/clinicajanicelamasradiologia" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V10H7v4h3v7h4v-7h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z"/></svg></a>
+          <a href="https://youtube.com/@clinicajanicelamasradiologia" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3Z"/></svg></a>
+          <a href="https://tiktok.com/@janicelamasradiologia" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.2V15a6 6 0 1 1-6-6h.5v3.3a2.7 2.7 0 1 0 2.2 2.7V3Z"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Unidade Lago Sul</h5><ul><li>SHIS QI 15, Comércio Local<br>Bloco F, Térreo</li><li>Seg a sex · 7h às 20h</li><li>Sáb e dom · 7h às 18h</li></ul></div>
+      <div><h5>Unidade Asa Sul</h5><ul><li>Ed. Oswaldo Cruz · SHLS 716<br>Conj. F, Sala 507, 5º andar</li><li>Seg a sex · 8h às 18h</li></ul></div>
+      <div><h5>Contato</h5><ul><li><a href="tel:+556132135161">Call center · (61) 3213-5161</a></li><li><a href="#" data-open-form>WhatsApp · (61) 3213-5162</a></li><li><a href="https://weblaudos.janicelamas.com.br" target="_blank" rel="noopener">Resultados de exames</a></li><li><a href="https://janicelamas.boaconsulta.com/" target="_blank" rel="noopener">Autoagendamento</a></li></ul></div>
+    </div>
+    <div class="ftr-bottom">
+      <span>Clínica de Mamografia de Brasília LTDA · CNPJ 38.050.860/0001-02 · Responsável técnica: Dra. Janice M. Lamas · CRM-DF 3570 · RQE 3569</span>
+      <span>Proposta de layout · Concept Agência</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Botão flutuante -->
+<button class="fab expanded" id="fab" data-open-form aria-label="Agendar pelo WhatsApp">
+  <span class="wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.2Z"/></svg></span>
+  <span class="lbl">Agendar pelo WhatsApp</span>
+</button>
+
+<!-- ================= MODAL · FICHA ================= -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="askTitle">
+  <div class="modal-bg" data-close></div>
+  <div class="sheet">
+    <button class="sheet-close" data-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+
+    <aside class="ficha">
+      <div class="ficha-top"><img src="assets/img/simbolo.svg" alt=""><div><b>Ficha de atendimento</b><small id="protoTop">Nº JL-0000-0000</small></div></div>
+      <div class="ficha-steps" id="fichaSteps"></div>
+      <div class="ficha-doc">
+        <div class="scan"></div>
+        <h6>Pré-cadastro <span>● Ao vivo</span></h6>
+        <dl id="fichaRows">
+          <div class="frow" data-f="motivo"><dt>Motivo</dt><dd></dd></div>
+          <div class="frow" data-f="exames"><dt>Exames</dt><dd></dd></div>
+          <div class="frow" data-f="unidade"><dt>Unidade</dt><dd></dd></div>
+          <div class="frow" data-f="atend"><dt>Atendimento</dt><dd></dd></div>
+          <div class="frow" data-f="pedido"><dt>Pedido</dt><dd></dd></div>
+          <div class="frow" data-f="nome"><dt>Paciente</dt><dd></dd></div>
+          <div class="frow" data-f="fone"><dt>WhatsApp</dt><dd></dd></div>
+          <div class="frow" data-f="periodo"><dt>Período</dt><dd></dd></div>
+        </dl>
+      </div>
+      <div class="ficha-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Dados protegidos conforme a LGPD</div>
+    </aside>
+
+    <div class="ask">
+      <div class="ask-head"><span class="count" id="askCount">ETAPA <b>01</b> / 05</span></div>
+      <form class="steps" id="steps" novalidate onsubmit="return false"></form>
+      <div class="done" id="done">
+        <div class="confetti" id="confetti"></div>
+        <div class="check-wrap">
+          <span class="burst"></span>
+          <svg viewBox="0 0 120 120"><circle class="c-fill" cx="60" cy="60" r="52"/><circle class="c-circle" cx="60" cy="60" r="54"/><path class="c-tick" d="M38 61l15 15 30-32"/></svg>
+        </div>
+        <h3>Ficha enviada!</h3>
+        <span class="proto">PROTOCOLO <b id="protoDone">JL-0000</b></span>
+        <p id="doneMsg">Abrimos o WhatsApp com a sua ficha preenchida. É só tocar em enviar e a nossa equipe continua o atendimento por lá.</p>
+        <div class="done-btns">
+          <a class="btn btn-wa" id="waAgain" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.2Z"/></svg>
+            Ir para o WhatsApp novamente
+          </a>
+          <button class="btn btn-ghost" id="redo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Refazer formulário</button>
+        </div>
+      </div>
+      <div class="ask-nav" id="askNav">
+        <button class="back" id="btnBack" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Voltar</button>
+        <span class="kbd">pressione <span>Enter ↵</span></span>
+        <button class="btn btn-red" id="btnNext" type="button" disabled><span id="nextLbl">Continuar</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
